@@ -479,7 +479,9 @@
     </option>
     <option name="NOT_USED_ELEMENT_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="5e5e5e"/>
+        <option name="FOREGROUND" value="b37f02"/>
+        <option name="EFFECT_COLOR" value="b37f02"/>
+        <option name="EFFECT_TYPE" value="2"/>
       </value>
     </option>
     <option name="SEARCH_RESULT_ATTRIBUTES">
@@ -532,6 +534,7 @@
     </option>
     <option name="WARNING_ATTRIBUTES">
       <value>
+        <option name="FOREGROUND" value="b37f02"/>
         <option name="EFFECT_COLOR" value="b37f02"/>
         <option name="ERROR_STRIPE_COLOR" value="b37f02"/>
         <option name="EFFECT_TYPE" value="2"/>
