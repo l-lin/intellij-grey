@@ -1,0 +1,11 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="40" height="40" rx="8" fill="#f2f2f2"/>
+  <!-- Border -->
+  <rect x="0.5" y="0.5" width="39" height="39" rx="7.5" stroke="#cccccc" stroke-width="1"/>
+  <!-- Letter G stylized -->
+  <path d="M28 20C28 24.4183 24.4183 28 20 28C15.5817 28 12 24.4183 12 20C12 15.5817 15.5817 12 20 12C22.4 12 24.55 13.1 26 14.8" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+  <path d="M20 20H27" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+  <!-- Accent dot -->
+  <circle cx="32" cy="8" r="3" fill="#5e5e5e"/>
+</svg>
