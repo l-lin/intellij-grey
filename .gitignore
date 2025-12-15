@@ -2,3 +2,6 @@ out
 *.jar
 *.iml
 .idea
+.gradle
+build
+.intellijPlatform
